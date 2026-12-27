@@ -1,0 +1,7 @@
+# Teleion Intel Multi-Industry Scenarios and Cinema Kits
+
+- Verified public bits: 92 in graph/items.jsonl
+- Live searchable Intel site: https://intel.teleionlabs.com/
+- Direct redirect: https://teleionlabs.com/intel
+- Keyless public MCP endpoint: https://intel.teleionlabs.com/mcp
+- Coverage: Game dev, hyper-realistic 3D/WebGPU/cinema mastering, manufacturing CNC/PCB, construction OSHA/NEC/EPA, hospitality FDA/POS, cold-chain FSMA/FMCSA, legal/startup 83(b)/FTC, insurance COI, nonprofit 990, grants SBIR, e-commerce DIM/Stripe, and MCP/D1 edge engineering.
